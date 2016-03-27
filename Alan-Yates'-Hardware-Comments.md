@@ -4,7 +4,7 @@
 
 ###### Lighthouse Receiver
 
-Hardware Interface | Component(s)*
+Hardware | Component(s)*
 ---|---
 MCU (Microcontroller Unit) | NXP LPC11U3x series MCU
 FPGA (Field Programmable Gate Array) | Lattice ICE40 series FPGA
