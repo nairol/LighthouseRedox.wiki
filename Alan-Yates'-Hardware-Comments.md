@@ -13,7 +13,7 @@ Amplifier frontend | 2N3904 or 2N3906
 IMU (Inertial Measurement Unit) | Invensense 6K series IMU
 Comparator | SOT23-5
 
-* All Components listed here are not verified to be in the final consumer versions of the vive.
+* All Components listed here are not official.
 
 ***
 
