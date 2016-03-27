@@ -28,7 +28,8 @@ The hardware is not really the issue, I could post the CAD tomorrow and you coul
 
 
 3. https://web.archive.org/web/20160326172628/https://twitter.com/vk2zay/status/711403660438208512
-> ![](https://github.com/greasysock/LighthouseRedox/blob/master/Cd9p2cVVIAIjbWv.jpg?raw=true)
+> The prototype of the version 7 lighthouse sensor.  I just can't bear to take it apart. 
+![](https://github.com/greasysock/LighthouseRedox/blob/master/Cd9p2cVVIAIjbWv.jpg?raw=true)
 
 4. https://web.archive.org/web/20160326173143/https://www.reddit.com/r/Vive/comments/429ce4/alan_yates_on_twitter_even_the_discrete/cz9jpua
 > Yeah looking at the SAMD21 datasheet it could probably handle enough sensors to make a minimal tracked object. There are versions of the D21 with USB as well.
