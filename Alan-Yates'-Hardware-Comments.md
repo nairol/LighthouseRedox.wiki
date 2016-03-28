@@ -4,15 +4,14 @@
 
 ###### Lighthouse Receiver
 
-Hardware | Component(s)*
----|---
-MCU (Microcontroller Unit) | NXP LPC11U3x series MCU
-FPGA (Field Programmable Gate Array) | Lattice ICE40 series FPGA
-Photodiode | BPW34
-Amplifier frontend | 2N3904 or 2N3906
-IMU (Inertial Measurement Unit) | Invensense 6K series IMU
-Comparator | SOT23-5
-
+Hardware | Component(s)* Yates Mentions | Equivalent Component Recommendations
+---|---|---
+MCU (Microcontroller Unit) | NXP LPC11U3x series MCU | [Arduino Zero] (https://www.arduino.cc/en/Main/ArduinoBoardZero) - Below Specs
+FPGA (Field Programmable Gate Array) | Lattice ICE40 series FPGA | [Mojo V3](https://embeddedmicro.com/products/mojo-v3.html) - Marginally Exceeds Specs
+Photodiode | BPW34 | [BPW34](https://www.sparkfun.com/products/9541)
+Amplifier frontend | 2N3904 or 2N3906 | TODO
+IMU (Inertial Measurement Unit) | Invensense 6K series IMU | [Kootek GY-521 MPU-6050](http://www.amazon.com/Kootek-MPU-6050-MPU6050-sensors-Accelerometer/dp/B008BOPN40)
+Comparator | SOT23-5 | [SOT23-5](http://www.mouser.com/Search/Refine.aspx?Keyword=voltage+regulator+sot23+5+3.3v)
 * All Components listed here are not official.
 
 ***
